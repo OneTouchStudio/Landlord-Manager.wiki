@@ -19,6 +19,7 @@ Link to the privacy policy of third party service providers used by the app
 * [UnityAds](https://unity3d.com/legal/privacy-policy)
 * [Chartboost](https://answers.chartboost.com/en-us/articles/200780269)
 * [GameAnalytics](https://gameanalytics.com/privacy)
+* [Epic Games] (https://www.unrealengine.com/en-US/eula)
 
 ##Log Data
 
