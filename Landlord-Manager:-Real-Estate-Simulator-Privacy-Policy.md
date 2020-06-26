@@ -1,4 +1,4 @@
-One Touch Studio built the Landlord Tycoon: Real Estate Manager app as a Free app. This SERVICE is provided by One Touch Studio at no cost and is intended for use as is.
+One Touch Studio built the Landlord Manager: Real Estate Simulator app as a Free app. This SERVICE is provided by One Touch Studio at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
