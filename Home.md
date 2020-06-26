@@ -1,1 +1,1 @@
-Welcome to the Landlord-City wiki!
+Welcome to the Landlord-Manager!
